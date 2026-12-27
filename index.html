@@ -16,7 +16,11 @@ button{cursor:pointer}:focus-visible{outline:2px solid var(--brand);outline-offs
 .btn{min-height:44px;padding:0 20px;border:1px solid var(--brand);border-radius:14px;background:var(--brand);color:var(--bg);font-weight:500;font-size:15px}
 .btn.alt{background:none;border-color:var(--line);color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.nar .tools input,.nar .tools select{flex:1 1 130px!important}body:not(.nar) #fl{display:none}[hidden]{display:none!important}.btn,.tabs,.tools input,.tools select,#f input,#f select,#f textarea,#x{border-radius:16px!important}.tabs button{border-radius:13px!important}.sel,.t select{border-radius:13px!important}#add,#addev,.newev,.new,#iss,#dlg{display:none!important}.sel{pointer-events:none}.t select{appearance:none;pointer-events:none;opacity:1!important;text-align:end}#g button[data-id],#soonlist button{cursor:default}#g .t>button:hover{text-decoration:none}</style></head><body>
+.nar .tools input,.nar .tools select{flex:1 1 130px!important}body:not(.nar) #fl{display:none}[hidden]{display:none!important}.btn,.tabs,.tools input,.tools select,#f input,#f select,#f textarea,#x{border-radius:16px!important}.tabs button{border-radius:13px!important}.sel,.t select{border-radius:13px!important}.locked main,.locked #iss,.locked .nv,.locked .z{display:none!important}body:not(.locked) #gate{display:none}
+#gate{padding:clamp(48px,12vh,120px) 20px;text-align:center}#gate p{max-width:30em;margin:0 auto 20px;font-size:16px;overflow-wrap:anywhere}
+#acct[hidden],#acct [hidden]{display:none}#acct{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}#acct button{border:0;background:none;color:#fff;text-decoration:underline;padding:0;min-height:44px}
+#memdlg h2{margin-bottom:12px}#memlist{list-style:none;padding:0;margin:0 0 14px;color:var(--mut)}#memlist li{display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);color:var(--ink);overflow-wrap:anywhere}#memlist button{border:0;background:none;color:var(--warn);min-height:44px;flex:none}
+#memform{display:grid;gap:10px}#memmail{font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:16px;background:var(--bg);height:76px;resize:vertical}#memdlg label{font-size:13px;color:var(--mut);display:grid;gap:4px}#memdlg details{margin-top:16px}#memdlg summary{cursor:pointer;min-height:44px;padding-block:10px;font-size:14px}#memmsg{min-height:1.5em;margin-top:12px;font-size:14px}.memact{display:flex;justify-content:space-between;gap:8px;margin-top:6px}</style></head><body class="locked">
 <style>
 #intro{position:fixed;inset:0;z-index:60;background:#fffcdc;overflow:hidden;cursor:pointer;transition:opacity .55s ease;border:0;padding:0;width:100%;height:100%}
 #intro.bye{opacity:0;pointer-events:none}#intro img{position:absolute;display:block}
@@ -74,6 +78,7 @@ footer{margin-top:0;font-size:13px}footer .w{display:flex;flex-wrap:wrap;gap:6px
 .tools #fold{margin-inline-start:auto}.vh{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.tabs{display:flex;background:var(--soft);border-radius:14px;padding:3px}.tabs button{border:0;background:none;min-height:38px;padding:0 14px;color:var(--mut);border-radius:12px;font-size:14px}.tabs button:hover{color:var(--ink)}.tabs [aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 3px #1018282e}
 .tools input,.tools select{height:44px;border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:0 12px;max-width:150px}
 </style>
+<section id="gate"><p id="gatemsg" role="status">載入中</p><button class="btn" id="gatebtn" hidden></button></section>
 <main><section id="soon" class="w"><h2 id="soonh">最近要忙的</h2><div id="soonlist"></div><button id="more" class="btn alt" hidden></button></section>
 <section class="w"><h2 id="gh" class="vh">任務</h2><div class="tools"><div class="tabs" role="group" aria-label="顯示方式"><button data-m="table">主表格</button><button data-m="gantt">甘特圖</button><button data-m="board">看板</button></div><button class="btn" id="add">＋ 新增</button>
 <input id="q" type="search" placeholder="搜尋任務" aria-label="搜尋任務"><button class="btn alt" id="fl" aria-expanded="false">篩選</button><select id="who" aria-label="負責人"></select>
@@ -169,7 +174,11 @@ dialog::backdrop{background:#101113a0}
 #toast[hidden]{display:none}#toast button{background:none;border:0;font-weight:500;text-decoration:underline;min-height:36px;flex:none}
 </style></main>
 <section id="iss"><details class="w"><summary id="ih">待確認事項</summary><div id="il"></div></details></section>
-<footer><div class="w"><span>政大藝術季企劃團隊</span><a href="https://www.nccu.edu.tw/p/426-1000-14.php?Lang=zh-tw">學校行事曆</a></div></footer>
+<footer><div class="w"><span>政大藝術季企劃團隊</span><a href="https://www.nccu.edu.tw/p/426-1000-14.php?Lang=zh-tw">學校行事曆</a><span id="acct" hidden><span id="acctmail"></span><button id="mem" hidden>管理名單</button><button id="out">登出</button></span></div></footer>
+<dialog id="memdlg" aria-labelledby="memt"><h2 id="memt">誰可以進來編輯</h2><ul id="memlist"></ul>
+<form id="memform"><label>加入信箱（可以一次貼很多個）<textarea id="memmail" autocomplete="off"></textarea></label><button class="btn">加入</button></form>
+<details><summary>匯入原本的資料</summary><input type="file" id="imp" accept=".json,application/json" aria-label="選擇 import-data.json"><button type="button" class="btn" id="impgo" hidden>開始匯入</button></details>
+<p id="memmsg" role="status"></p><div class="memact"><span></span><button type="button" class="btn alt" id="memx">關閉</button></div></dialog>
 <dialog id="dlg" aria-labelledby="ft"><form id="f"><div class="full hd2"><h2 id="ft">編輯任務</h2><button type="button" id="x" aria-label="關閉">✕</button></div>
 <div class="full kind" id="kind" role="group" aria-label="要新增什麼"><button type="button" data-kd="">任務</button><button type="button" data-kd="1">活動</button></div>
 <label class="full"><span id="nl">任務</span><input id="f-name" required maxlength="120"></label>
@@ -185,7 +194,6 @@ dialog::backdrop{background:#101113a0}
 <p class="full" id="err" role="alert"></p>
 <div class="full act"><button type="button" class="btn alt" id="del">刪除</button><button type="button" class="btn alt" id="no">取消</button><button class="btn" id="ok">儲存</button></div></form></dialog>
 <div id="tip" role="tooltip" hidden></div>
-<script src="data.js"></script>
 <div id="toast" role="status" hidden><span></span><button type="button">復原</button></div>
 <script>
 {
@@ -213,14 +221,14 @@ const has=(t,v)=>v==='all'||inA(t,v)||t.type!=='校曆'&&!!DEPT[v]&&(t.project==
 const area=(t,v)=>v!=='all'&&inA(t,v)?v:AREA[(t.areas||[])[0]]?t.areas[0]:'shared';
 const people=t=>String(t.owner||'').split(/[、,，]/).map(s=>s.trim()).filter(s=>s&&s!=='—');
 
-const sel=(t,c)=>`<select class="${c}" data-s="${esc(t.status)}" data-id="${esc(t.id)}" tabindex="-1" aria-label="${esc(t.name)}狀態">${STS.map(s=>`<option${s===t.status?' selected':''}>${s}</option>`).join('')}</select>`;
+const sel=(t,c)=>`<select class="${c}" data-s="${esc(t.status)}" data-id="${esc(t.id)}" aria-label="${esc(t.name)}狀態">${STS.map(s=>`<option${s===t.status?' selected':''}>${s}</option>`).join('')}</select>`;
 const own=t=>esc(people(t).join('、'));
 const pill=t=>{if(S(t)==null)return`<button class="pill tbd" data-id="${esc(t.id)}">還沒定</button>`;return`<button class="pill${late(t)?' late':''}" data-id="${esc(t.id)}">${span(t)}</button>`};
 const groups=(list,v,on,f)=>{let h='';for(const k of Object.keys(AREA)){const inA=list.filter(t=>area(t,v)===k).sort((x,y)=>(x.areas?.[0]!==k)-(y.areas?.[0]!==k));for(const p of new Set(inA.map(t=>t.project)))h+=f(k,p,inA.filter(t=>t.project===p))}return h};
 const gid=(v,k,p)=>mode+v+k+p,isOpen=(v,k,p,on)=>on||(open[gid(v,k,p)]??(k!=='calendar'||mode==='gantt'));
 const table=(list,v,on)=>groups(list,v,on,(k,p,ts)=>{const o=isOpen(v,k,p,on),d=ts.filter(t=>S(t)!=null),cal=k==='calendar';
   return`<div class="grp" style="--c:var(--${k})"><div class="gh" data-g="${esc(ts.map(t=>t.id).join(' '))}"><button data-p="${esc(gid(v,k,p))}" aria-expanded="${!!o}"><u></u>${esc(p)}</button><small>${ts.length} 項${d.length?'，'+md(Math.min(...d.map(S)))+'–'+md(Math.max(...d.map(E))):''}</small></div>${o?`<div class="tb"><div class="tr hd"><span>任務</span><span>負責</span><span>狀態</span><span>日期</span></div>${ts.map(t=>`<div class="tr" data-g="${esc(t.id)}"><button class="nm" data-id="${esc(t.id)}">${esc(t.name)}</button><div class="own">${own(t)}</div><div class="sc">${cal?'':sel(t,'sel')}</div><div class="tm">${pill(t)}</div></div>`).join('')}<button class="new" data-new="${esc(k)}" data-pj="${esc(p)}">＋ 加一項</button></div>`:''}</div>`});
-const board=(list,v)=>'<div class="kb">'+STS.map((x,i)=>{const ts=list.filter(t=>t.type!=='校曆'&&t.status===x).sort((a,b)=>(S(a)??1e9)-(S(b)??1e9));return`<section class="col" data-col="${x}" style="--s:var(${SC[i]});--t:${['var(--ink)','#1e2433','#fff','#fff'][i]}"><h3>${x} ${ts.length}</h3>${ts.map(t=>`<article class="card" data-g="${esc(t.id)}" style="--c:var(--${area(t,v)})"><small><u></u>${esc(t.project)}</small><button class="nm" data-id="${esc(t.id)}">${esc(t.name)}</button>${pill(t)}<div class="own">${own(t)}</div>${sel(t,'sel')}</article>`).join('')}</section>`}).join('')+'</div>';
+const board=(list,v)=>'<div class="kb">'+STS.map((x,i)=>{const ts=list.filter(t=>t.type!=='校曆'&&t.status===x).sort((a,b)=>(S(a)??1e9)-(S(b)??1e9));return`<section class="col" data-col="${x}" style="--s:var(${SC[i]});--t:${['var(--ink)','#1e2433','#fff','#fff'][i]}"><h3>${x} ${ts.length}</h3>${ts.map(t=>`<article class="card" draggable="true" data-g="${esc(t.id)}" style="--c:var(--${area(t,v)})"><small><u></u>${esc(t.project)}</small><button class="nm" data-id="${esc(t.id)}">${esc(t.name)}</button>${pill(t)}<div class="own">${own(t)}</div>${sel(t,'sel')}</article>`).join('')}</section>`}).join('')+'</div>';
 const K=(st,t,c='')=>`<span><u class="${c}" style="--k:${st}"></u>${t}</span>`;
 const KEY=K('color-mix(in srgb,var(--mut) 40%,var(--bg))','淺色長條：準備期間')+K('var(--mut)','深色長條：舉行期間')+K('var(--mut)','圓點：DDL','d')+K('var(--ink)','直線：今天','n');
 function render(){
@@ -289,12 +297,12 @@ function iss(v){
   $('il').innerHTML=is.map(i=>`<article class="${i.done?'ok':''}"><h3>${esc(i.title)}</h3><p>${esc(i.found)}</p><p>目前先照：${esc(i.using)}</p><p>找誰決定：${esc(i.who)}</p><label><input type="checkbox" data-i="${esc(i.id)}"${i.done?' checked':''}>決定好了</label></article>`).join('');
 }
 function toast(m,undo,label='復原'){const e=$('toast');e.firstElementChild.textContent=m;const b=e.lastElementChild;b.hidden=!undo;b.textContent=label;b.onclick=()=>{e.hidden=true;Promise.resolve(undo()).catch(bad)};e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,8000)}
-const why=e=>/permission|denied|forbidden|role|unauth/i.test((e?.code||'')+(e?.message||''))?'你沒有編輯權限，請擁有者把你設為可編輯。':'沒有儲存成功，請再試一次。';
+const why=e=>/permission|denied|forbidden|role|unauth/i.test((e?.code||'')+(e?.message||''))?'你沒有編輯權限，請管理人把你加進名單。':'沒有儲存成功，請再試一次。';
 const bad=e=>{toast(why(e));render()};
 const strip=({id,...r})=>r,ref=id=>db.doc('tasks/'+id);
 async function status(id,s){const t=tasks.find(x=>x.id===id);if(!t||t.status===s)return;const old=t.status;await ref(id).update({status:s});toast(`「${t.name}」改為${s}`,()=>ref(id).update({status:old}))}
 let evt=false;
-function show(t,vals,ev){return;
+function show(t,vals,ev){
   evt=!!ev;
   edit=t?t.id:'';armed=false;$('del').textContent='刪除';$('del').hidden=!t;$('err').textContent='';$('ft').textContent=t?'編輯任務':'新增';$('kind').hidden=!!t;document.querySelectorAll('[data-kd]').forEach(b=>b.setAttribute('aria-pressed',!!b.dataset.kd===evt));$('mo').open=!1;
   $('nl').textContent=evt?'活動名稱':'任務';$('tl').textContent=evt?'地點、時間或其他說明':'備註與出處';$('mo').hidden=$('l-project').hidden=$('l-status').hidden=evt;$('f-project').required=!evt;$('f-name').maxLength=evt?40:120;
@@ -392,12 +400,18 @@ let day=today();setInterval(()=>{if(today()!==day){day=today();render()}},6e4);
 const say=m=>{if(!tasks)$('g').innerHTML=`<p class="msg">${m}</p>`};
 $('st').value=mem.st||'';
 document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view()&&a.setAttribute('aria-current','page'));$('iss').hidden=true;
-async function start(d){
+async function start(d,handle){
   let draft=d&&d.dlg;
   window.claude?.hot?.snapshot?.(()=>({open,cur,q:$('q').value,dlg:$('dlg').open?{id:edit,v:vals(),ev:evt}:null}));
   if(d){open=d.open||{};if(d.cur)cur=d.cur;$('q').value=d.q||''}
-  tasks=(window.DATA||[]).slice().sort((x,y)=>(x.order||0)-(y.order||0));render();
+  const slow=setTimeout(()=>say('資料載入比較久，請重新整理。'),10000);
+  db=handle;
+  if(!db){clearTimeout(slow);say('這裡讀不到資料，請重新整理。');return}
+  const rows=s=>s.docs.map(x=>({...x.data(),id:x.id})).sort((a,b)=>(a.order||0)-(b.order||0));
+  const err=()=>{clearTimeout(slow);say('資料讀取失敗，請重新整理。')};
+  db.collection('tasks').onSnapshot(s=>{if(s.metadata?.fromCache&&!s.docs.length)return;clearTimeout(slow);tasks=rows(s);render();if(draft){const t=tasks.find(x=>x.id===draft.id);if(t||!draft.id)show(t||null,draft.v,draft.ev);draft=null}},err);
+  db.collection('issues').onSnapshot(s=>{issues=rows(s);render()},()=>{});
 }
-window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+window.startApp=h=>start(null,h);
 }
-</script></body></html>
+</script><script type="module" src="fb.js"></script></body></html>

@@ -1,0 +1,1175 @@
+{
+"tasks/c01": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2026-12-28",
+"name": "寒假開始",
+"note": "政大 115 學年度行事曆",
+"order": 700,
+"owner": "—",
+"project": "校曆",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c02": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-01-01",
+"name": "元旦（放假）",
+"note": "政大 115 學年度行事曆",
+"order": 710,
+"owner": "—",
+"project": "校曆",
+"start": "2027-01-01",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c03": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-03-01",
+"name": "和平紀念日連假",
+"note": "政大 115 學年度行事曆",
+"order": 740,
+"owner": "—",
+"project": "校曆",
+"start": "2027-02-28",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c04": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-04-06",
+"name": "兒童節、清明連假",
+"note": "政大 115 學年度行事曆",
+"order": 750,
+"owner": "—",
+"project": "校曆",
+"start": "2027-04-04",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c05": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-04-07",
+"name": "校際活動週（停課一日）",
+"note": "政大 115 學年度行事曆：停課不停班",
+"order": 760,
+"owner": "—",
+"project": "校曆",
+"start": "2027-04-07",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c06": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-05-01",
+"name": "勞動節連假",
+"note": "政大 115 學年度行事曆",
+"order": 780,
+"owner": "—",
+"project": "校曆",
+"start": "2027-04-30",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c07": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-05-29",
+"name": "畢業典禮",
+"note": "政大 115 學年度行事曆",
+"order": 800,
+"owner": "—",
+"project": "校曆",
+"start": "2027-05-29",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/c08": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-06-07",
+"name": "暑假開始",
+"note": "政大 115 學年度行事曆",
+"order": 820,
+"owner": "—",
+"project": "校曆",
+"start": "2027-06-07",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/t01": {
+"areas": [
+"events"
+],
+"basis": "明列",
+"end": "2026-12-28",
+"name": "與市集廠商開會",
+"note": "召部 12/26 會議寫「下週一 13」，解讀為 12/28 13:00",
+"order": 10,
+"owner": "季涵",
+"project": "市集",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t02": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "決定與廠商拿固定金額或分成",
+"note": "市集＋晚會會議紀錄待辦；同時確認「25 萬」是營收還是未扣成本",
+"order": 20,
+"owner": "季涵、召部",
+"project": "市集",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t03": {
+"areas": [
+"events"
+],
+"basis": "推估",
+"end": "2027-01-27",
+"name": "交市集企劃（含攤商資料）給幼君",
+"note": "11/26 例會：活動前 3 個月交；由 4/27 往前推",
+"order": 30,
+"owner": "季涵、宥均",
+"project": "市集",
+"start": "2027-01-27",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t04": {
+"areas": [
+"events"
+],
+"basis": "明列",
+"end": "2027-04-29",
+"name": "《彼當時，夏日雜貨店》市集",
+"note": "市集二企：四維道，11:30–21:00",
+"order": 40,
+"owner": "季涵、宥均",
+"project": "市集",
+"start": "2027-04-27",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t05": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "向四維堂確認租借",
+"note": "11/26 例會：詢問租借並提供企劃書細節",
+"order": 50,
+"owner": "詠筑、宥均",
+"project": "二手拍賣",
+"start": "",
+"status": "待確認",
+"type": "籌備"
+},
+"tasks/t06": {
+"areas": [
+"events"
+],
+"basis": "暫定",
+"end": "2027-04-28",
+"name": "《尋寶時陣》二手拍賣",
+"note": "二手拍賣二企：四維堂；開放時段文件寫法不一",
+"order": 60,
+"owner": "詠筑、宥均",
+"project": "二手拍賣",
+"start": "2027-04-26",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t07": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "晚會主題與 dress code 企劃",
+"note": "市集＋晚會會議紀錄待辦",
+"order": 70,
+"owner": "活動部",
+"project": "晚會派對",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t08": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "借雨備場地（四維堂）並問清雨天違約處理",
+"note": "市集＋晚會會議紀錄待辦",
+"order": 80,
+"owner": "活動部",
+"project": "晚會派對",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t09": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "確認表演者檔期與報價",
+"note": "目前只有口頭報價，檔期未確認",
+"order": 90,
+"owner": "活動部",
+"project": "晚會派對",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t10": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "晚會派對",
+"note": "12/26 會議列入，但日期空白",
+"order": 100,
+"owner": "活動部",
+"project": "晚會派對",
+"start": "",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t14": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "完成故事架構與關卡",
+"note": "11/26 例會：故事架構差不多完成",
+"order": 140,
+"owner": "季涵、蕾蓁",
+"project": "實境解謎",
+"start": "",
+"status": "進行中",
+"type": "籌備"
+},
+"tasks/t15": {
+"areas": [
+"events",
+"curation"
+],
+"basis": "待定",
+"end": "",
+"name": "與策展部協調動線及展期",
+"note": "12/2 例會：展覽分期，會影響解謎動線",
+"order": 150,
+"owner": "季涵、蕾蓁、策展部",
+"project": "實境解謎",
+"start": "",
+"status": "進行中",
+"type": "籌備"
+},
+"tasks/t16": {
+"areas": [
+"events"
+],
+"basis": "暫定",
+"end": "2027-05-14",
+"name": "《童年載入中⋯》實境解謎",
+"note": "實境解謎二企：山上、山下校區",
+"order": 160,
+"owner": "季涵、蕾蓁",
+"project": "實境解謎",
+"start": "2027-05-03",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t17": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "找團扇講師並確認日期、場地",
+"note": "原為山中廚房／烘焙課，12/27 改為團扇手作",
+"order": 170,
+"owner": "宥均、詠筑",
+"project": "團扇手作課",
+"start": "",
+"status": "待確認",
+"type": "籌備"
+},
+"tasks/t17b": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "團扇手作課",
+"note": "12/27 由烘焙課改為團扇手作，日期未定",
+"order": 175,
+"owner": "宥均、詠筑",
+"project": "團扇手作課",
+"start": "",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t18": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-02-14",
+"name": "活動部擺攤企劃書",
+"note": "12/26 會議：寒假生出來",
+"order": 180,
+"owner": "活動部",
+"project": "擺攤／藝術週",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t19": {
+"areas": [
+"events"
+],
+"basis": "待定",
+"end": "",
+"name": "活動部擺攤",
+"note": "12/26 會議：敲二月學期初或二月底",
+"order": 190,
+"owner": "活動部",
+"project": "擺攤／藝術週",
+"start": "",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t20": {
+"areas": [
+"events"
+],
+"basis": "暫定",
+"end": "2027-03-25",
+"name": "藝術週紀念品攤位",
+"note": "11/26 例會：玩具 2–3 種，貼紙由視設部設計",
+"order": 200,
+"owner": "活動部",
+"project": "擺攤／藝術週",
+"start": "2027-03-23",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t21": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2026-12-20",
+"name": "各活動終企定稿",
+"note": "工作總表第 15 週；雲端目前只看到二企",
+"order": 210,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2026-12-14",
+"status": "待確認",
+"type": "死線"
+},
+"tasks/t22": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-02-07",
+"name": "廠商洽談、合作與簽約",
+"note": "活動部工作總表：寒假",
+"order": 220,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t23": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-02-07",
+"name": "活動粗流、人力需求與工作人員須知",
+"note": "活動部工作總表：寒假",
+"order": 230,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t24": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-02-07",
+"name": "購買道具、徵物",
+"note": "活動部工作總表：寒假",
+"order": 240,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t25": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-02-07",
+"name": "宣傳排程與視覺設計需求",
+"note": "活動部工作總表：寒假；需交行銷部、視設部",
+"order": 250,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2026-12-28",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t26": {
+"areas": [
+"events"
+],
+"basis": "明列",
+"end": "2027-01-15",
+"name": "借場地",
+"note": "召部 12/26 會議",
+"order": 260,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2027-01-15",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t27": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-02-21",
+"name": "部內招工、排班、道具採購與印刷",
+"note": "活動部工作總表",
+"order": 270,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2027-02-15",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t28": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-03-07",
+"name": "完整細流（場地、時間、收支、人力、物品）",
+"note": "活動部工作總表",
+"order": 280,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2027-02-22",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t29": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-03-21",
+"name": "各活動跨部門合作會議",
+"note": "活動部工作總表",
+"order": 290,
+"owner": "活動部、各部",
+"project": "活動部共通",
+"start": "2027-03-15",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t30": {
+"areas": [
+"events"
+],
+"basis": "依週次",
+"end": "2027-03-28",
+"name": "最終細節、完整 rundown 與對接",
+"note": "活動部工作總表",
+"order": 300,
+"owner": "活動部",
+"project": "活動部共通",
+"start": "2027-03-22",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t31": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2026-12-20",
+"name": "確認場地與創作者",
+"note": "策展部工作總表第 15 週",
+"order": 310,
+"owner": "策展部",
+"project": "展覽籌備",
+"start": "2026-12-14",
+"status": "待確認",
+"type": "籌備"
+},
+"tasks/t32": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-01-31",
+"name": "對外徵件",
+"note": "策展部工作總表：第 15 週開始，1/25–1/31 截止",
+"order": 320,
+"owner": "策展部",
+"project": "展覽籌備",
+"start": "2026-12-14",
+"status": "待確認",
+"type": "籌備"
+},
+"tasks/t33": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-04-11",
+"name": "部內展品製作",
+"note": "第 15 週開始，4/5–4/11 展品須 100% 完成",
+"order": 330,
+"owner": "策展部",
+"project": "展覽籌備",
+"start": "2026-12-14",
+"status": "待確認",
+"type": "籌備"
+},
+"tasks/t34": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-01-31",
+"name": "確認展品進度",
+"note": "策展部工作總表",
+"order": 340,
+"owner": "策展部",
+"project": "展覽籌備",
+"start": "2027-01-25",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t35": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-02-28",
+"name": "佈展、策展、顧展人力與回饋表單",
+"note": "策展部工作總表",
+"order": 350,
+"owner": "策展部",
+"project": "展覽籌備",
+"start": "2027-02-22",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t36": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-03-07",
+"name": "專案一驗：展品、金流、視覺二版、文案二版",
+"note": "第五次例會；總表註明為最後停損點",
+"order": 360,
+"owner": "策展部",
+"project": "專案驗收與印刷",
+"start": "2027-03-01",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t37": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-03-28",
+"name": "專案二驗：金流、視覺終版、文案、印刷需求",
+"note": "第六次例會",
+"order": 370,
+"owner": "策展部",
+"project": "專案驗收與印刷",
+"start": "2027-03-22",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t38": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-04-04",
+"name": "統一送印刷",
+"note": "策展部工作總表",
+"order": 380,
+"owner": "策展部",
+"project": "專案驗收與印刷",
+"start": "2027-03-29",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t39": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-04-11",
+"name": "專案總驗：所有展品 100%",
+"note": "第七次例會",
+"order": 390,
+"owner": "策展部",
+"project": "專案驗收與印刷",
+"start": "2027-04-05",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t40": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-04-25",
+"name": "顧展注意事項、攝影討論",
+"note": "策展部工作總表",
+"order": 400,
+"owner": "策展部、攝影部",
+"project": "展期",
+"start": "2027-04-19",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t41": {
+"areas": [
+"curation"
+],
+"basis": "依週次",
+"end": "2027-05-23",
+"name": "藝術季展期",
+"note": "策展部、行銷部工作總表皆標為藝術季",
+"order": 410,
+"owner": "策展部",
+"project": "展期",
+"start": "2027-04-26",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t42": {
+"areas": [
+"curation"
+],
+"basis": "待定",
+"end": "",
+"name": "策展部擺攤",
+"note": "12/26 會議：敲三月底",
+"order": 420,
+"owner": "策展部",
+"project": "策展部擺攤",
+"start": "",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t43": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2026-12-31",
+"name": "確認各組招新意願、名額與需求",
+"note": "活動部 12/28，其他各部 12/27；最晚 12/31 前",
+"order": 430,
+"owner": "召部、各部",
+"project": "招新",
+"start": "2026-12-27",
+"status": "進行中",
+"type": "死線"
+},
+"tasks/t44": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-01-24",
+"name": "開放報名、審報名與登記面試時間",
+"note": "召部 12/26 會議：共 15 天",
+"order": 440,
+"owner": "召部",
+"project": "招新",
+"start": "2027-01-10",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t45": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-01-25",
+"name": "確認整體面試時間",
+"note": "召部 12/26 會議",
+"order": 450,
+"owner": "召部",
+"project": "招新",
+"start": "2027-01-25",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t46": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-01-26",
+"name": "寄面試通知",
+"note": "08:00 排程寄出",
+"order": 460,
+"owner": "召部",
+"project": "招新",
+"start": "2027-01-26",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t47": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-01-29",
+"name": "面試時間調整期",
+"note": "召部 12/26 會議",
+"order": 470,
+"owner": "召部",
+"project": "招新",
+"start": "2027-01-27",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t48": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-02-03",
+"name": "面試",
+"note": "召部 12/26 會議：共 5 天",
+"order": 480,
+"owner": "召部、各部",
+"project": "招新",
+"start": "2027-01-30",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t49": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-02-04",
+"name": "確認面試結果",
+"note": "當天是春節連假第一天",
+"order": 490,
+"owner": "召部",
+"project": "招新",
+"start": "2027-02-04",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t50": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2027-02-14",
+"name": "寄出並公告錄取結果",
+"note": "2/13 08:00 排程寄出",
+"order": 500,
+"owner": "召部",
+"project": "招新",
+"start": "2027-02-13",
+"status": "未開始",
+"type": "死線"
+},
+"tasks/t51": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "新夥伴全會",
+"note": "任務追蹤管理月曆列有此項，但該週沒有日期",
+"order": 510,
+"owner": "召部",
+"project": "招新",
+"start": "",
+"status": "未開始",
+"type": "活動"
+},
+"tasks/t52": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2026-12-27",
+"name": "二企：死語測驗結果貼文",
+"note": "12/12 部會：12/27 以前",
+"order": 520,
+"owner": "彥寧",
+"project": "行銷",
+"start": "2026-12-21",
+"status": "待確認",
+"type": "死線"
+},
+"tasks/t53": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2026-12-31",
+"name": "二企：繞口令 Reels",
+"note": "12/12 部會：12/31 以前發布",
+"order": 530,
+"owner": "妘妮",
+"project": "行銷",
+"start": "2026-12-21",
+"status": "待確認",
+"type": "死線"
+},
+"tasks/t54": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2026-12-31",
+"name": "二企：死語科普貼文",
+"note": "12/12 部會：12/31 以前發布",
+"order": 540,
+"owner": "舒愉",
+"project": "行銷",
+"start": "2026-12-21",
+"status": "待確認",
+"type": "死線"
+},
+"tasks/t55": {
+"areas": [
+"shared"
+],
+"basis": "明列",
+"end": "2026-12-27",
+"name": "行銷二企製圖終版",
+"note": "11/28 行銷部會：初版 12/20、終版 12/27",
+"order": 550,
+"owner": "視設部",
+"project": "視設",
+"start": "2026-12-21",
+"status": "待確認",
+"type": "死線"
+},
+"tasks/t56": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "主視覺、貼文模板與頭像",
+"note": "12/26 會議；策展部預計 3/1–3/7 收視覺二版",
+"order": 560,
+"owner": "視設部",
+"project": "視設",
+"start": "",
+"status": "待確認",
+"type": "籌備"
+},
+"tasks/t57": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "上傳進度表與作品圖",
+"note": "召部 12/26 會議",
+"order": 570,
+"owner": "視設部",
+"project": "視設",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t58": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "發布拉贊總表",
+"note": "召部 12/26 會議；另需補 1–2 位新人",
+"order": 580,
+"owner": "公關部",
+"project": "公關",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t59": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "市集拉贊寄信分工",
+"note": "召部 12/26 會議",
+"order": 590,
+"owner": "公關部",
+"project": "公關",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t60": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "公開活動側拍",
+"note": "召部 12/26 會議；依各活動日期排班",
+"order": 600,
+"owner": "攝影部",
+"project": "攝影",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t61": {
+"areas": [
+"shared"
+],
+"basis": "待定",
+"end": "",
+"name": "規劃下學期社課",
+"note": "12/26 會議列入，內容空白",
+"order": 610,
+"owner": "召部",
+"project": "社課",
+"start": "",
+"status": "未開始",
+"type": "籌備"
+},
+"tasks/t62": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-02-10",
+"name": "春節連假",
+"note": "政大 115 學年度行事曆",
+"order": 720,
+"owner": "—",
+"project": "校曆",
+"start": "2027-02-04",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/t63": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-02-15",
+"name": "第二學期開始上課",
+"note": "政大 115 學年度行事曆",
+"order": 730,
+"owner": "—",
+"project": "校曆",
+"start": "2027-02-15",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/t64": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-04-16",
+"name": "期中考週",
+"note": "政大 115 學年度行事曆：期中隨堂考試，教師可自行安排",
+"order": 770,
+"owner": "—",
+"project": "校曆",
+"start": "2027-04-12",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/t65": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-05-22",
+"name": "校慶、運動會、校友返校日（停課）",
+"note": "政大 115 學年度行事曆：5/20 校慶、5/20–5/21 運動會、5/22 全球校友返校日",
+"order": 790,
+"owner": "—",
+"project": "校曆",
+"start": "2027-05-20",
+"status": "未開始",
+"type": "校曆"
+},
+"tasks/t66": {
+"areas": [
+"calendar"
+],
+"basis": "明列",
+"end": "2027-06-04",
+"name": "期末考週",
+"note": "政大 115 學年度行事曆：期末隨堂考試，教師可自行安排",
+"order": 810,
+"owner": "—",
+"project": "校曆",
+"start": "2027-05-31",
+"status": "未開始",
+"type": "校曆"
+},
+"issues/i1": {
+"areas": [
+"events",
+"curation",
+"shared"
+],
+"done": true,
+"found": "活動部以 2/15 為第 1 週、期中週 3/29–4/4；策展部與行銷部以 3/1 為第 1 週、期中週 4/19–4/25。學校行事曆是 2/15 開始上課",
+"order": 10,
+"title": "下學期週次對不上",
+"using": "照各部總表寫的日期區間，不看週次",
+"who": "召部統一，各部更新總表"
+},
+"issues/i2": {
+"areas": [
+"events"
+],
+"done": false,
+"found": "二手拍賣 4/26–4/28、市集 4/27–4/29，重疊兩天，宥均是兩邊的副負責人",
+"order": 20,
+"title": "二手拍賣與市集撞期",
+"using": "兩個日期都照二企",
+"who": "活動部安排人力"
+},
+"issues/i3": {
+"areas": [
+"events"
+],
+"done": false,
+"found": "二企寫三天都是 11:00–19:00，但場控表寫 4/28 17:00 離場；會議紀錄是 4/26 12:00–18:00、4/27 11:00–18:00、4/28 11:00–16:00",
+"order": 30,
+"title": "二手拍賣開放時段",
+"using": "只列日期，不列時段",
+"who": "詠筑，並更新企劃書"
+},
+"issues/i4": {
+"areas": [
+"events"
+],
+"done": false,
+"found": "12/26 會議列出晚會但沒有日期；12/9 紀錄提到四維堂 4/28 18:00 後已有人預約",
+"order": 40,
+"title": "晚會派對日期",
+"using": "日期待定",
+"who": "活動部、召部"
+},
+"issues/i6": {
+"areas": [
+"events",
+"curation"
+],
+"done": false,
+"found": "解謎想橫跨藝術季，但策展部各展分期展出，玩家一次可能只能玩到一個展",
+"order": 60,
+"title": "實境解謎與展覽動線",
+"using": "5/3–5/14",
+"who": "季涵、蕾蓁、策展部"
+},
+"issues/i7": {
+"areas": [
+"events"
+],
+"done": false,
+"found": "同一份市集二企，一處寫 30 元，一處寫 5 元",
+"order": 70,
+"title": "市集集章折價金額",
+"using": "未採用",
+"who": "季涵、宥均"
+},
+"issues/i8": {
+"areas": [
+"events",
+"curation"
+],
+"done": false,
+"found": "11/26 會議定藝術週紀念品攤位 3/23–3/25；12/26 會議又寫活動部敲二月、策展部敲三月底",
+"order": 80,
+"title": "擺攤與藝術週是否同一件事",
+"using": "分成三項",
+"who": "召部"
+},
+"issues/i9": {
+"areas": [
+"shared"
+],
+"done": true,
+"found": "2/4 確認面試結果，當天是春節連假第一天",
+"order": 90,
+"title": "面試結果確認撞春節",
+"using": "照 2/4",
+"who": "召部"
+}
+}

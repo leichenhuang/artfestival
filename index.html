@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>政大藝術季專案進度</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&display=swap">
+<style>
+/* 簡約商務：白底、細線、低彩度；活動深藍、策展古銅、全團石灰 */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131416);--ink:light-dark(#17191c,#eceae6);--mut:light-dark(#696d73,#9ea2a8);--line:light-dark(#e6e6e3,#2b2d31);--soft:light-dark(#f7f7f5,#1b1c1f);--warn:light-dark(#a33d2c,#e58a78);--events:light-dark(#1f3a5f,#86a6cf);--curation:light-dark(#96713c,#cfab75);--shared:light-dark(#6d757e,#9aa3ad);--calendar:light-dark(#8d8f92,#85888c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1,h2,h3,p{margin:0}h2{font-weight:500;font-size:21px;line-height:1.3}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}:focus-visible{outline:2px solid var(--events);outline-offset:2px}
+.btn{min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--bg);font-weight:500;font-size:15px}
+.btn.alt{background:none;border-color:var(--line);color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#add,#iss,#dlg{display:none}.t select{appearance:none;pointer-events:none;opacity:1!important;text-align:end}#g button[data-id],#soonlist button{cursor:default}#g .t>button:hover{text-decoration:none}</style></head><body>
+<style>
+header{border-bottom:1px solid var(--line);padding-top:clamp(28px,4vw,48px)}
+header .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between}
+h1{font-weight:500;font-size:clamp(27px,3.6vw,36px);line-height:1.2}
+header p{margin:8px 0 22px;color:var(--mut);font-size:15px}
+nav{display:flex;gap:30px}
+nav a{min-height:48px;display:flex;align-items:center;color:var(--mut);text-decoration:none;border-bottom:2px solid #0000;margin-bottom:-1px}
+nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);font-weight:500;border-color:var(--ink)}
+</style>
+<header><div class="w"><div><h1>政大藝術季專案進度</h1><p id="sub">第 11 屆</p></div>
+<nav aria-label="檢視"><a href="#all">總覽</a><a href="#events">活動</a><a href="#curation">策展</a></nav></div></header>
+<style>
+#soon{padding-block:34px 10px}#soon h2{margin-bottom:10px}
+#soonlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 40px}
+#soonlist button{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:baseline;text-align:start;background:none;border:0;border-bottom:1px solid var(--line);padding:11px 0;min-height:44px;font-size:15px}
+#soonlist button:hover{border-color:var(--ink)}#soonlist b{font-weight:500;font-size:16px;font-variant-numeric:tabular-nums}
+#soonlist small{display:block;font-size:13px;color:var(--mut)}
+#more{margin-top:12px}#soonlist .late b,#soonlist .late small{color:var(--warn)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:36px 14px}
+.tools h2{margin-inline-end:auto}
+.tools input,.tools select{height:44px;border:1px solid var(--line);border-radius:3px;background:var(--bg);padding:0 10px;max-width:150px}
+</style>
+<main><section id="soon" class="w"><h2 id="soonh">接下來兩週</h2><div id="soonlist"></div><button id="more" class="btn alt" hidden></button></section>
+<section class="w"><div class="tools"><h2 id="gh">時間軸</h2>
+<input id="q" type="search" placeholder="搜尋任務" aria-label="搜尋任務"><select id="who" aria-label="負責人"></select>
+<select id="st" aria-label="狀態"><option value="">全部狀態</option><option>未開始</option><option>進行中</option><option>待確認</option><option>已完成</option></select>
+<button class="btn" id="add">新增任務</button></div>
+<style>
+#g{--l:300px;position:relative;border-top:1px solid var(--ink)}
+.ms,.r{display:grid;grid-template-columns:var(--l) 1fr}
+.ms{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+.ms>div{position:relative;height:34px;font-size:13px;color:var(--mut)}.ms i{position:absolute;font-style:normal;padding-inline-start:5px;border-inline-start:1px solid var(--line);height:34px;line-height:34px;white-space:nowrap;overflow:hidden}
+.ar{font-weight:500;font-size:15px;padding:26px 0 8px;display:flex;gap:9px;align-items:center;color:var(--ink)}.ar::before{content:"";width:9px;height:9px;background:var(--c)}
+.r{border-bottom:1px solid var(--line);min-height:46px;align-items:stretch}
+.p{background:var(--soft)}
+.p>button{display:flex;gap:8px;align-items:center;background:none;border:0;padding:6px 8px;text-align:start;font-weight:500;font-size:15px}
+.p>button::before{content:"";width:6px;height:6px;margin-inline:2px 4px;border:solid var(--mut);border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);flex:none}
+.p>button[aria-expanded=true]::before{transform:rotate(45deg)}
+.p small{margin-inline-start:auto;font-weight:400;font-size:13px;color:var(--mut);white-space:nowrap}
+.t{display:grid;grid-template-columns:1fr 88px;gap:8px;align-items:center;padding:6px 8px 6px 24px}
+.t>button{background:none;border:0;padding:0;text-align:start;font-size:15px;line-height:1.35;min-height:34px}
+.t>button:hover{text-decoration:underline}
+.t small{display:block;font-size:13px;color:var(--mut)}
+.t select{height:34px;border:1px solid #0000;border-radius:3px;background:none;color:var(--mut);font-size:13px;padding:0 6px;width:88px}
+.t select:hover{border-color:var(--line)}.t select option{background:var(--bg);color:var(--ink)}.t select[data-s=進行中]{color:var(--ink);font-weight:500}.t select[data-s=已完成]{opacity:.65}.t select[data-s=待確認]{color:var(--warn)}
+.k{position:relative;overflow:hidden}
+.k i,.now{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.now{background:var(--ink)}
+.b{position:absolute;top:50%;height:12px;margin-top:-6px;border-radius:2px;min-width:7px;border:0;padding:0;background:var(--c)}
+.b.籌備{background:color-mix(in srgb,var(--c) 30%,var(--bg))}
+.b.死線{min-width:12px;border-radius:99px;box-shadow:inset 0 0 0 2px var(--c);background:var(--bg)}
+.b.校曆{opacity:.5}.b.done{opacity:.35}
+.b.late{outline:1px solid var(--warn);outline-offset:3px}
+.no{position:absolute;inset:0;display:flex;align-items:center;padding-inline-start:10px;font-size:13px;color:var(--mut)}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;padding:12px 0;color:var(--mut)}
+.key span{display:flex;gap:7px;align-items:center}.key .b{position:static;margin:0;width:26px;--c:var(--events)}.key .b.死線{width:12px}
+.msg{padding:36px 0;color:var(--mut)}
+@media(max-width:640px){#g{--l:0px}.ms,.r{grid-template-columns:1fr}.ms>div:first-child{display:none}.k{height:28px}.k.o{display:none}.t{padding-inline-start:8px}.tools h2{width:100%}.tools input,.tools select{flex:1;max-width:none}.t select{height:40px}.r{padding-bottom:4px}}
+</style>
+<div id="g"><p class="msg">載入中</p></div>
+<div class="key"><span><i class="b 籌備"></i>籌備</span><span><i class="b 死線"></i>死線</span><span><i class="b 活動"></i>活動當天</span><span>直線是今天，紅框是逾期</span></div></section>
+<style>
+#iss{background:var(--soft);margin-top:44px;padding-block:44px 56px}
+#il{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:30px 40px;margin-top:22px}
+#il article{border-top:1px solid var(--ink);padding-top:14px}#il h3{font-size:16px;font-weight:500;line-height:1.4}
+#il p{font-size:14px;margin-top:6px;color:var(--mut)}#il label{display:flex;gap:10px;align-items:center;min-height:44px;font-size:14px;width:max-content;cursor:pointer}
+#il input{width:17px;height:17px;accent-color:var(--ink)}#il .ok h3{text-decoration:line-through}#il .ok{opacity:.5}
+dialog{border:0;border-radius:4px;padding:28px;width:min(560px,calc(100vw - 24px));background:var(--bg);color:var(--ink);max-height:92dvh;overflow:auto}
+dialog::backdrop{background:#101113a0}
+#f{display:grid;grid-template-columns:1fr 1fr;gap:12px}#f h2,#f .full{grid-column:1/-1}
+#f label{font-size:13px;color:var(--mut);display:grid;gap:4px}
+#f input,#f select,#f textarea{font-size:16px;color:var(--ink);height:44px;border:1px solid var(--line);border-radius:3px;background:var(--bg);padding:0 10px;width:100%}
+#f textarea{height:84px;padding:8px 10px;resize:vertical}
+#f .full.act{display:flex;gap:8px;flex-wrap:wrap}#del{margin-inline-end:auto}#err{color:var(--warn)}#err:empty{display:none}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:3px;padding:8px 18px;display:flex;gap:14px;align-items:center;z-index:9;width:max-content;max-width:calc(100vw - 24px)}
+#toast[hidden]{display:none}#toast button{background:none;border:0;font-weight:500;text-decoration:underline;min-height:36px;flex:none}
+</style></main>
+<section id="iss"><div class="w"><h2 id="ih">待確認事項</h2><div id="il"></div></div></section>
+<dialog id="dlg" aria-labelledby="ft"><form id="f"><h2 id="ft">編輯任務</h2>
+<label class="full">任務<input id="f-name" required maxlength="120"></label>
+<label>歸類<select id="f-area"><option value="events">活動</option><option value="curation">策展</option><option value="events,curation">活動＋策展</option><option value="shared">全團共通</option><option value="calendar">校曆</option></select></label>
+<label>專案<input id="f-project" list="pl" required maxlength="40"><datalist id="pl"></datalist></label>
+<label>開始<input id="f-start" type="date"></label><label>截止<input id="f-end" type="date"></label>
+<label>負責<input id="f-owner" maxlength="60" placeholder="用、分隔多人"></label>
+<label>狀態<select id="f-status"><option>未開始</option><option>進行中</option><option>待確認</option><option>已完成</option></select></label>
+<label>類型<select id="f-type"><option>籌備</option><option>死線</option><option>活動</option><option>校曆</option></select></label>
+<label>日期依據<select id="f-basis"><option>明列</option><option>暫定</option><option>依週次</option><option>推估</option><option>待定</option></select></label>
+<label class="full">備註與出處<textarea id="f-note" maxlength="600"></textarea></label>
+<p class="full" id="err" role="alert"></p>
+<div class="full act"><button type="button" class="btn alt" id="del">刪除</button><button type="button" class="btn alt" id="no">取消</button><button class="btn" id="ok">儲存</button></div></form></dialog>
+<script src="data.js"></script>
+<div id="toast" role="status" hidden><span></span><button type="button">復原</button></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const AREA={events:'活動',curation:'策展',shared:'全團共通',calendar:'校曆'},TYPES=['籌備','死線','活動','校曆'],STS=['未開始','進行中','待確認','已完成'];
+const F=['name','project','start','end','owner','status','type','basis','note'];
+let db=null,tasks=null,issues=[],open={},edit=null,wait=false,armed=false,more=false,tt=0,failed='';
+let mem={};try{mem=JSON.parse(localStorage.getItem('nccuaf')||'{}')||{}}catch{}
+const keep=()=>{try{localStorage.setItem('nccuaf',JSON.stringify({who:$('who').value,st:$('st').value}))}catch{}};
+const D=s=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(s||'');return m?Date.UTC(m[1],m[2]-1,m[3])/864e5:null};
+const today=()=>{const d=new Date;return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5};
+const md=n=>{const d=new Date(n*864e5);return d.getUTCMonth()+1+'/'+d.getUTCDate()};
+const S=t=>D(t.start)??D(t.end),E=t=>D(t.end)??D(t.start);
+const span=t=>S(t)==null?'日期待定':S(t)===E(t)?md(S(t)):md(S(t))+'–'+md(E(t));
+const late=t=>t.type!=='校曆'&&t.status!=='已完成'&&E(t)!=null&&E(t)<today();
+const view=()=>['events','curation'].includes(location.hash.slice(1))?location.hash.slice(1):'all';
+const has=(t,v)=>v==='all'||(t.areas||[]).includes(v);
+const area=(t,v)=>v!=='all'&&has(t,v)?v:AREA[(t.areas||[])[0]]?t.areas[0]:'shared';
+const people=t=>String(t.owner||'').split(/[、,，]/).map(s=>s.trim()).filter(s=>s&&s!=='—');
+
+function render(){
+  if(!tasks)return;
+  if(document.activeElement?.matches?.('#g select')){wait=true;return}
+  wait=false;
+  const v=view(),n=today(),fid=document.activeElement?.dataset?.id;
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  const mine=tasks.filter(t=>has(t,v)),real=mine.filter(t=>t.type!=='校曆');
+  $('sub').textContent=`第 11 屆，${v==='all'?'全部':AREA[v]} ${real.length} 項，完成 ${real.filter(t=>t.status==='已完成').length} 項，${real.filter(t=>S(t)==null).length} 項日期待定`;
+  $('gh').textContent=v==='all'?'統一時間軸':AREA[v]+'時間軸';
+  const near=real.filter(t=>late(t)||t.status!=='已完成'&&E(t)!=null&&(E(t)>=n&&E(t)<=n+14||S(t)>=n&&S(t)<=n+14)).map(t=>({t,d:late(t)?E(t):S(t)>=n&&S(t)<=n+14&&E(t)>n+14?S(t):E(t)})).sort((a,b)=>a.d-b.d);
+  const cap=more?99:9;$('soonlist').innerHTML=near.slice(0,cap).map(({t,d})=>`<button data-id="${esc(t.id)}" class="${late(t)?'late':''}"><b>${md(d)}</b><span>${esc(t.name)}<small>${late(t)?'逾期，':d===E(t)?'截止，':'開始，'}${esc(t.owner)}</small></span></button>`).join('')||'<p>兩週內沒有到期的任務。</p>';$('more').hidden=near.length<=9;$('more').textContent=more?'收合':`再看 ${near.length-9} 項`;
+  const w=$('who').value||mem.who||'',ps=[...new Set(tasks.flatMap(people))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+  $('who').innerHTML='<option value="">全部負責人</option>'+ps.map(p=>`<option>${esc(p)}</option>`).join('');$('who').value=ps.includes(w)?w:'';mem.who='';
+  $('pl').innerHTML=[...new Set(tasks.map(t=>t.project))].map(p=>`<option value="${esc(p)}">`).join('');
+  const q=$('q').value.trim().toLowerCase(),fw=$('who').value,fs=$('st').value,on=q||fw||fs;
+  const list=tasks.filter(t=>(has(t,v)||(t.areas||[]).includes('calendar'))&&(!q||[t.name,t.project,t.owner,t.note].join(' ').toLowerCase().includes(q))&&(!fw||people(t).includes(fw))&&(!fs||t.status===fs&&t.type!=='校曆'));
+  const all=tasks.filter(t=>S(t)!=null);
+  let a=Math.min(n,...all.map(S)),z=Math.max(n+30,...all.map(E));const mon=x=>{const d=new Date(x*864e5);return[d.getUTCFullYear(),d.getUTCMonth()]};
+  a-=(new Date(a*864e5).getUTCDay()+6)%7;z+=3;const L=z-a,X=x=>(x-a)/L*100;
+  const ms=[];for(let[y,m]=mon(a);;m++){const s=Math.max(a,Date.UTC(y,m,1)/864e5),e=Date.UTC(y,m+1,1)/864e5;if(s>z)break;ms.push([s,Math.min(e,z),new Date(Date.UTC(y,m,1)).getUTCMonth()+1])}
+  const grid=ms.slice(1).map(m=>`<i style="left:${X(m[0])}%"></i>`).join('')+`<span class="now" style="left:${X(n)}%"></span>`;
+  const bar=(t,c)=>S(t)==null?'':`<button class="b ${TYPES.includes(t.type)?t.type:'籌備'}${t.status==='已完成'?' done':''}${late(t)?' late':''}" data-id="${esc(t.id)}" style="--c:var(--${c});left:${X(S(t))}%;width:${(Math.max(E(t),S(t))-S(t)+1)/L*100}%" title="${esc(t.name)} ${span(t)}" aria-label="${esc(t.name)} ${span(t)}"></button>`;
+  const tbd=`<span class="no" style="left:${X(n)}%">日期待定</span>`;
+  const rank={籌備:0,校曆:0,活動:1,死線:2};
+  let h=`<div class="ms"><div></div><div>${ms.map(m=>`<i style="left:${X(m[0])}%;width:${(m[1]-m[0])/L*100}%">${(m[1]-m[0])/L>.05?m[2]+'月':''}</i>`).join('')}</div></div>`,cnt=0;
+  for(const k of Object.keys(AREA)){
+    const inA=list.filter(t=>area(t,v)===k).sort((x,y)=>(x.areas?.[0]!==k)-(y.areas?.[0]!==k));if(!inA.length)continue;
+    h+=`<div class="ar" style="--c:var(--${k})">${AREA[k]}</div>`;
+    for(const p of new Set(inA.map(t=>t.project))){
+      const ts=inA.filter(t=>t.project===p),id=v+k+p,o=on?true:open[id]??(v!=='all'&&k!=='calendar'),dn=ts.filter(t=>t.status==='已完成').length;cnt+=ts.length;
+      const lane=[...ts].sort((x,y)=>(rank[x.type]||0)-(rank[y.type]||0)).map(t=>bar(t,k)).join('');
+      h+=`<div class="r p"><button data-p="${esc(id)}" aria-expanded="${o}">${esc(p)}<small>${k==='calendar'?ts.length+' 項':dn+'/'+ts.length+' 完成'}</small></button><div class="k${o?' o':''}">${grid}${o?'':lane||tbd}</div></div>`;
+      if(o)h+=ts.map(t=>`<div class="r"><div class="t"><button data-id="${esc(t.id)}">${esc(t.name)}<small>${span(t)}${t.basis&&!['明列','待定'].includes(t.basis)?'（'+esc(t.basis)+'）':''} ${esc(t.owner==='—'?'':t.owner)}</small></button>${t.type==='校曆'?'':`<select data-s="${esc(t.status)}" data-id="${esc(t.id)}" tabindex="-1" aria-label="${esc(t.name)}狀態">${STS.map(s=>`<option${s===t.status?' selected':''}>${s}</option>`).join('')}</select>`}</div><div class="k">${grid}${bar(t,k)||tbd}</div></div>`).join('');
+    }
+  }
+  $('g').innerHTML=cnt?h:`<p class="msg">${tasks.length?'沒有符合條件的任務。':'還沒有任務，按「新增任務」開始。'}</p>`;
+  if(fid)[...document.querySelectorAll('#g [data-id]')].find(e=>e.dataset.id===fid)?.focus({preventScroll:true});
+  const is=issues.filter(i=>has(i,v)).sort((x,y)=>!!x.done-!!y.done||x.order-y.order);
+  $('iss').hidden=!is.length;$('ih').textContent=`待確認事項，還有 ${is.filter(i=>!i.done).length} 件`;
+  $('il').innerHTML=is.map(i=>`<article class="${i.done?'ok':''}"><h3>${esc(i.title)}</h3><p>${esc(i.found)}</p><p>先採用：${esc(i.using)}</p><p>由誰決定：${esc(i.who)}</p><label><input type="checkbox" data-i="${esc(i.id)}"${i.done?' checked':''}>已處理</label></article>`).join('');
+}
+function toast(m,undo){const e=$('toast');e.firstElementChild.textContent=m;const b=e.lastElementChild;b.hidden=!undo;b.onclick=()=>{e.hidden=true;undo().catch(bad)};e.hidden=false;clearTimeout(tt);tt=setTimeout(()=>e.hidden=true,8000)}
+const why=e=>/permission|denied|forbidden|role|unauth/i.test((e?.code||'')+(e?.message||''))?'你沒有編輯權限，請擁有者把你設為可編輯。':'沒有儲存成功，請再試一次。';
+const bad=e=>{toast(why(e));render()};
+const strip=({id,...r})=>r,ref=id=>db.doc('tasks/'+id);
+async function status(id,s){const t=tasks.find(x=>x.id===id);if(!t||t.status===s)return;const old=t.status;await ref(id).update({status:s});toast(`「${t.name}」改為${s}`,()=>ref(id).update({status:old}))}
+function show(t,vals){return;
+  edit=t?t.id:'';armed=false;$('del').textContent='刪除';$('del').hidden=!t;$('err').textContent='';$('ft').textContent=t?'編輯任務':'新增任務';
+  const v=view(),x=vals||t||{status:'未開始',type:'籌備',basis:'暫定'};
+  for(const k of F)$('f-'+k).value=x[k]??'';
+  $('f-area').value=x.area||(x.areas||[v==='all'?'shared':v]).join(',');if(!$('f-area').value)$('f-area').value='shared';
+  if(!$('dlg').open)$('dlg').showModal();
+}
+const vals=()=>{const o={};for(const k of F)o[k]=$('f-'+k).value.trim();o.area=$('f-area').value;return o};
+document.addEventListener('click',e=>{
+  const p=e.target.closest('[data-p]');if(p){open[p.dataset.p]=p.getAttribute('aria-expanded')!=='true';render();[...document.querySelectorAll('[data-p]')].find(x=>x.dataset.p===p.dataset.p)?.focus();return}
+  const b=e.target.closest('button[data-id]');if(b){const t=tasks.find(x=>x.id===b.dataset.id);if(t)show(t)}
+});
+document.addEventListener('change',e=>{
+  const x=e.target;
+  if(x.matches('#g select')){const id=x.dataset.id,s=x.value;x.blur();status(id,s).catch(bad)}
+  if(x.dataset.i)db.doc('issues/'+x.dataset.i).update({done:x.checked}).catch(bad);
+});
+document.addEventListener('focusout',()=>setTimeout(()=>wait&&render()));
+for(const i of['q','who','st'])$(i).addEventListener('input',()=>{keep();render()});
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+$('add').onclick=()=>db?show(null):toast('資料還沒載入，暫時不能新增。');
+$('more').onclick=()=>{more=!more;render()};
+$('no').onclick=()=>$('dlg').close();
+$('f').onsubmit=async e=>{
+  e.preventDefault();const{area:ar,...o}=vals();
+  if(o.start&&!o.end)o.end=o.start;if(o.end&&!o.start)o.start=o.end;
+  if(o.start>o.end){$('err').textContent='截止日早於開始日，請修正日期。';return}
+  o.areas=ar.split(',');if(!o.start)o.basis='待定';
+  const t=tasks.find(x=>x.id===edit);$('ok').disabled=true;
+  try{
+    if(edit&&!t){$('err').textContent='這項任務剛被刪除，無法儲存。';return}
+    if(t){const old={};for(const k in o)old[k]=t[k]??'';await ref(t.id).update(o);toast('已儲存',()=>ref(t.id).update(old))}
+    else{const id='n'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);o.order=Math.max(0,...tasks.map(x=>x.order||0))+10;await ref(id).set(o);toast('已新增',()=>ref(id).delete())}
+    $('dlg').close();
+  }catch(x){$('err').textContent=why(x)}finally{$('ok').disabled=false}
+};
+$('del').onclick=async()=>{
+  if(!armed){armed=true;$('del').textContent='再按一次確認刪除';return}
+  const t=tasks.find(x=>x.id===edit);if(!t){$('dlg').close();return}
+  try{await ref(t.id).delete();$('dlg').close();toast('已刪除',()=>ref(t.id).set(strip(t)))}catch(x){$('err').textContent=why(x)}
+};
+let day=today();setInterval(()=>{if(today()!==day){day=today();render()}},6e4);
+const say=m=>{if(!tasks)$('g').innerHTML=`<p class="msg">${m}</p>`};
+$('st').value=mem.st||'';
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+view()&&a.setAttribute('aria-current','page'));$('iss').hidden=true;
+async function start(d){
+  let draft=d&&d.dlg;
+  window.claude?.hot?.snapshot?.(()=>({open,q:$('q').value,dlg:$('dlg').open?{id:edit,v:vals()}:null}));
+  if(d){open=d.open||{};$('q').value=d.q||''}
+  tasks=(window.DATA||[]).slice().sort((x,y)=>(x.order||0)-(y.order||0));render();
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script></body></html>

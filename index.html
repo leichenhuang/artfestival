@@ -16,7 +16,7 @@ button{cursor:pointer}:focus-visible{outline:2px solid var(--brand);outline-offs
 .btn{min-height:44px;padding:0 20px;border:1px solid var(--brand);border-radius:14px;background:var(--brand);color:var(--bg);font-weight:500;font-size:15px}
 .btn.alt{background:none;border-color:var(--line);color:var(--ink)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.nar .tools input,.nar .tools select{flex:1 1 130px!important}body:not(.nar) #fl{display:none}[hidden]{display:none!important}.btn,.z,.tabs,.tools input,.tools select,#f input,#f select,#f textarea,#x{border-radius:16px!important}.z button,.tabs button{border-radius:13px!important}.sel,.t select{border-radius:13px!important}#add,#addev,.newev,.new,#iss,#dlg{display:none!important}.sel{pointer-events:none}.t select{appearance:none;pointer-events:none;opacity:1!important;text-align:end}#g button[data-id],#soonlist button{cursor:default}#g .t>button:hover{text-decoration:none}</style></head><body>
+.nar .tools input,.nar .tools select{flex:1 1 130px!important}body:not(.nar) #fl{display:none}[hidden]{display:none!important}.btn,.tabs,.tools input,.tools select,#f input,#f select,#f textarea,#x{border-radius:16px!important}.tabs button{border-radius:13px!important}.sel,.t select{border-radius:13px!important}#add,#addev,.newev,.new,#iss,#dlg{display:none!important}.sel{pointer-events:none}.t select{appearance:none;pointer-events:none;opacity:1!important;text-align:end}#g button[data-id],#soonlist button{cursor:default}#g .t>button:hover{text-decoration:none}</style></head><body>
 <style>
 #intro{position:fixed;inset:0;z-index:60;background:#fffcdc;overflow:hidden;cursor:pointer;transition:opacity .55s ease;border:0;padding:0;width:100%;height:100%}
 #intro.bye{opacity:0;pointer-events:none}#intro img{position:absolute;display:block}
@@ -40,24 +40,29 @@ if(seen)o.hidden=true;else{t=setTimeout(end,5000);addEventListener('load',()=>{i
 </script>
 <style>
 header{background:#fffcdc;color:#30355f}
-header .w{padding-block:12px}
-#logo{border:0;background:none;padding:0;flex:none;line-height:0;border-radius:12px}#logo img{height:clamp(52px,6vw,72px);width:auto}
-.brand{display:flex;gap:16px;align-items:center}
+header{position:relative;overflow:hidden;height:clamp(136px,15vw,200px)}
+header .art{position:absolute;right:0;top:0;height:100%;width:clamp(150px,34vw,440px);object-fit:cover;object-position:100% 78%}
+@media(max-width:640px){header .art{mask-image:linear-gradient(90deg,#0000,#000 22%)}}
+header .w{position:relative;height:100%;display:flex;align-items:center}
+#logo{border:0;background:none;padding:0;flex:none;line-height:0;border-radius:12px}#logo img{height:clamp(58px,8.6vw,116px);width:auto}
+.brand{display:flex;gap:clamp(12px,2vw,26px);align-items:center}.brand>div{display:grid;gap:8px;justify-items:start}
 footer{background:#4f6f47;color:#fff}
 .nv{background:var(--bg);border-bottom:1px solid var(--line)}
 header .top{display:flex;gap:12px 24px;align-items:center;justify-content:space-between}
-h1{font-weight:600;font-size:clamp(13px,3.5vw,21px);line-height:1.35;color:#30355f}
+h1{font-weight:600;font-size:clamp(13px,2.4vw,27px);line-height:1.35;color:#30355f}
 .nv{position:sticky;top:0;z-index:6}
 nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
 nav a{flex:none;min-height:46px;display:flex;align-items:center;padding:0 16px;color:var(--mut);text-decoration:none;border-bottom:3px solid #0000}
 nav a:first-child{margin-inline-start:-16px}
 nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);font-weight:600;border-color:var(--events)}
 footer{margin-top:0;font-size:13px}footer .w{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;padding-block:22px}footer a{color:#fff}
-.z{display:flex;align-items:center;border:0;background:#ffffffb8;border-radius:14px;height:44px;flex:none}
-.z button{width:38px;height:42px;border:0;background:none;font-weight:600;font-size:13px;border-radius:12px}.z button:hover{background:#fff}.z button:disabled{opacity:.35;cursor:default}
-.z #z0{width:48px;font-weight:500}
+.z{display:flex;align-items:center;margin-inline-start:-4px}
+.z button{border:0;background:none;padding:0;height:44px;color:#30355f}
+#zm,#zp{width:44px;display:grid;place-items:center}#zm svg,#zp svg{width:32px;height:32px;padding:9px;border-radius:50%;background:#fff;box-shadow:0 1px 2px #30355f1f;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+#zm:hover svg,#zp:hover svg{background:#f3efd0}.z button:disabled{cursor:default}.z button:disabled svg{opacity:.45}
+.z #z0{min-width:52px;font-size:14px;font-weight:400}.z #z0:hover{text-decoration:underline}
 </style>
-<header><div class="w"><div class="top"><div class="brand"><button id="logo" aria-label="歇熱誌，再看一次開場"><img src="logo.png" alt="歇熱誌" width="500" height="417"></button><h1>政大藝術季專案進度</h1></div><div class="z" role="group" aria-label="整體大小"><button id="zm" aria-label="縮小">A−</button><button id="z0" aria-label="恢復預設大小">100%</button><button id="zp" aria-label="放大">A+</button></div></div></div></header><div class="nv"><nav class="w" aria-label="部門"><a href="#all">總覽</a><a href="#events">活動</a><a href="#curation">策展</a><a href="#core">召部</a><a href="#marketing">行銷</a><a href="#visual">視設</a><a href="#pr">公關</a><a href="#photo">攝影</a></nav></div>
+<header><img class="art" src="art.webp" alt="" width="1197" height="853"><div class="w"><div class="top"><div class="brand"><button id="logo" aria-label="歇熱誌，再看一次開場"><img src="logo.png" alt="歇熱誌" width="500" height="417"></button><div><h1>政大藝術季專案進度</h1><div class="z" role="group" aria-label="整體大小"><button id="zm" aria-label="縮小"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12"/></svg></button><button id="z0" title="恢復預設大小" aria-label="恢復預設大小">100%</button><button id="zp" aria-label="放大"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h12M7 1v12"/></svg></button></div></div></div></div></div></header><div class="nv"><nav class="w" aria-label="部門"><a href="#all">總覽</a><a href="#events">活動</a><a href="#curation">策展</a><a href="#core">召部</a><a href="#marketing">行銷</a><a href="#visual">視設</a><a href="#pr">公關</a><a href="#photo">攝影</a></nav></div>
 <style>
 #soon{padding-block:20px 0}#soon h2{margin-bottom:10px}
 #soonlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:0 40px}
